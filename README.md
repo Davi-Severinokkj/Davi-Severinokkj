@@ -55,7 +55,7 @@ Alguns projetos que desenvolvi ou estou desenvolvendo:
 
 ## 📫 Vamos nos conectar?
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/davi-severino/)
+[![LinkedIn](https://www.linkedin.com/in/davi-severino?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
 
 ---
 
