@@ -1,16 +1,62 @@
-## Hi there 👋
+# Olá! Eu sou o Davi Severino 👋
 
-<!--
-**Davi-Severinokkj/Davi-Severinokkj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Desenvolvimento de Sistemas e desenvolvedor em formação.
 
-Here are some ideas to get you started:
+Sou apaixonado por tecnologia e desenvolvimento de soluções web. Tenho maior afinidade com o desenvolvimento back-end, especialmente utilizando PHP e MySQL, mas também trabalho com front-end.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Acredito que a programação é um processo constante de aprendizado. Gosto de transformar ideias em projetos reais e evoluir a cada linha de código.
+
+---
+
+## 💻 Tecnologias e ferramentas
+
+**Front-end**
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap
+
+**Back-end**
+- PHP
+- MySQL
+- APIs REST
+- JSON
+
+**Ferramentas**
+- Git e GitHub
+- Visual Studio Code
+- Figma
+- XAMPP
+
+---
+
+## 🚀 Projetos
+
+Alguns projetos que desenvolvi ou estou desenvolvendo:
+
+| Projeto | Descrição | Tecnologias |
+|---|---|---|
+| **Recanto do Café** | Sistema web para uma cafeteria, com cardápio e gerenciamento de produtos. | PHP, MySQL, HTML, CSS, JS |
+| **Aurora Café** | Sistema administrativo para gerenciamento de produtos de uma cafeteria fictícia. | PHP, MySQL, JS |
+| **BarberFlow** | Sistema de gerenciamento e agendamento para barbearias. | PHP, MySQL, HTML, CSS |
+| **Tabela Periódica** | Aplicação interativa com os 118 elementos químicos. | HTML, CSS, JavaScript, JSON |
+| **Magnus** | Desenvolvimento de interface para um projeto de cliente. | HTML, CSS, JavaScript |
+
+---
+
+## 🎯 Atualmente
+
+- Aprimorando meus conhecimentos em PHP e JavaScript.
+- Estudando banco de dados e desenvolvimento back-end.
+- Desenvolvendo projetos próprios para meu portfólio.
+- Buscando oportunidades para crescer profissionalmente na área de tecnologia.
+
+---
+
+## 📫 Vamos nos conectar?
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/davi-severino/)
+
+---
+
+*Humilde em tudo o que faço. Sempre aprendendo, construindo e evoluindo.*
